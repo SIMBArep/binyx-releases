@@ -6,20 +6,24 @@ SIMBA helps Windows users spot performance bottlenecks and review security alert
 
 [Business trial details in Hebrew](https://binyx-shield.bennybra.chatgpt.site/he#trial) · [One-year business trial for up to 10 PCs](https://binyx-shield.bennybra.chatgpt.site/en#trial)
 
-## Active pilot channels
+## Stable releases
 
 The apps verify each update manifest’s RSA/SHA-256 signature using the built-in release public key.
 
 | Component | Version | Signed channel | Delivery |
 |---|---:|---|---|
-| Client / Agent | 1.13.1 | [client.json](channels/client.json) | [Core ZIP](updates/v1.13.1/Binyx-Update-1.13.1.zip) — compatible in-place update |
-| Operator | 1.13.1 | [operator.json](channels/operator.json) | [Operator setup](downloads/Binyx-Operator-Setup-1.13.1-Pilot.exe) |
-| License Manager | 1.13.0 | [owner.json](channels/owner.json) | Private pilot installer supplied by Binyx |
+| Client / Agent | 1.14.0 | [client.json](channels/stable/client.json) | [Core ZIP](updates/v1.14.0/Binyx-Update-1.14.0.zip) — for compatible 1.14+ launchers |
+| Operator | 1.14.0 | [operator.json](channels/stable/operator.json) | [Operator setup](downloads/Binyx-Operator-Setup-1.14.0.exe) |
+| License Manager | 1.14.0 | [owner.json](channels/stable/owner.json) | Private installer supplied by Binyx |
 | Brand Studio | 1.10.0 | [studio.json](channels/studio.json) | Private pilot installer supplied by Binyx |
 
 ### Installation
 
-[Windows client setup](downloads/Binyx-Setup-1.13.1-Pilot.exe) · [Operator setup](downloads/Binyx-Operator-Setup-1.13.1-Pilot.exe)
+**Upgrading a pilot PC?** Run the full 1.14.0 setup once to install the new launcher. Stable is the default. To opt in to Beta, select Channel under Support and settings or open Updates in the Operator app or License Manager. Returning to Stable waits for a newer version. No forced downgrade.
+
+[Beta guide](https://binyx-shield.bennybra.chatgpt.site/beta#english) · [Release notes](https://binyx-shield.bennybra.chatgpt.site/changelog#english) · [Beta notices](channels/beta/)
+
+[Windows client setup](downloads/Binyx-Setup-1.14.0.exe) · [Operator setup](downloads/Binyx-Operator-Setup-1.14.0.exe)
 
 For managed PCs, publish your branding in the operator app and share the enrollment ID privately. Use a workstation label without personal details. An operator must approve each PC.
 
@@ -27,8 +31,8 @@ Compatible clients can receive the signed core update separately. Older versions
 
 Windows testing is still in progress. The installers do not yet have Authenticode signatures.
 
-- Binyx-Operator-Setup-1.13.1-Pilot.exe SHA-256 `29066ddc3db858712f8f7ccf771c58b084154991259f479425a019156fc302f0`
-- Binyx-Setup-1.13.1-Pilot.exe SHA-256 `e38a98b8153fb4655021fb54b1376256f306ca83f60f5b8a2e831e5e6a8b1329`
+- Binyx-Operator-Setup-1.14.0.exe SHA-256 `adce34e7d3b04f51825569a67b0dc12f6fed8b54d7ea29a560ff07eb5bdb312e`
+- Binyx-Setup-1.14.0.exe SHA-256 `f70d49e3ceb732c007a2673907990da737b803d9e5beaa1d02efc21355b45e94`
 
 ### Previous pilot files
 
