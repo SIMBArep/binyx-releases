@@ -12,14 +12,14 @@ The apps verify each update manifest’s RSA/SHA-256 signature using the built-i
 
 | Component | Version | Signed channel | Delivery |
 |---|---:|---|---|
-| Client / Agent | 1.11.1 | [client.json](channels/client.json) | [Core ZIP](updates/v1.11.1/Binyx-Update-1.11.1.zip) — compatible in-place update |
-| Operator | 1.11.1 | [operator.json](channels/operator.json) | [Operator setup](downloads/Binyx-Operator-Setup-1.11.1-Pilot.exe) |
-| License Manager | 1.11.0 | [owner.json](channels/owner.json) | Private pilot installer supplied by Binyx |
+| Client / Agent | 1.12.0 | [client.json](channels/client.json) | [Core ZIP](updates/v1.12.0/Binyx-Update-1.12.0.zip) — compatible in-place update |
+| Operator | 1.12.0 | [operator.json](channels/operator.json) | [Operator setup](downloads/Binyx-Operator-Setup-1.12.0-Pilot.exe) |
+| License Manager | 1.12.0 | [owner.json](channels/owner.json) | Private pilot installer supplied by Binyx |
 | Brand Studio | 1.10.0 | [studio.json](channels/studio.json) | Private pilot installer supplied by Binyx |
 
 ### Installation
 
-[Windows client setup](downloads/Binyx-Setup-1.11.1-Pilot.exe) · [Operator setup](downloads/Binyx-Operator-Setup-1.11.1-Pilot.exe)
+[Windows client setup](downloads/Binyx-Setup-1.12.0-Pilot.exe) · [Operator setup](downloads/Binyx-Operator-Setup-1.12.0-Pilot.exe)
 
 For managed PCs, publish your branding in the operator app and share the enrollment ID privately. Use a workstation label without personal details. An operator must approve each PC.
 
@@ -27,8 +27,8 @@ Compatible clients can receive the signed core update separately. Older versions
 
 Windows testing is still in progress. The installers do not yet have Authenticode signatures.
 
-- Binyx-Operator-Setup-1.11.1-Pilot.exe SHA-256 `993270d4ea46c5c29b90e3bbc8a7bbf671195387a7111137bf97180dd2b7f85b`
-- Binyx-Setup-1.11.1-Pilot.exe SHA-256 `aefe95943b2982b40665cbe41865d73ca110ee7c0d067413a828a118db8dc1cc`
+- Binyx-Operator-Setup-1.12.0-Pilot.exe SHA-256 `29c972f733beb093f531a911b7708c8930e225b22a63f942630b268281ab34a4`
+- Binyx-Setup-1.12.0-Pilot.exe SHA-256 `9a0813f2b596b282cf7199fc96a8aff05618fe40abce15a2096410c687c61077`
 
 ### Previous pilot files
 
