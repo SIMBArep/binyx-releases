@@ -1,5 +1,13 @@
 # SIMBA · Binyx Israel
 
+SIMBA helps Windows users spot performance bottlenecks and review security alerts. IT teams and managed service providers (MSPs) can approve PCs, organise them by customer and review encrypted health reports.
+
+SIMBA עוזרת למשתמשי Windows לזהות מה מאט את המחשב ולבדוק התרעות אבטחה. צוותי מחשוב וספקי שירות (MSP) יכולים לאשר צימוד של תחנות, לארגן אותן לפי לקוח ולעיין בדוחות מצב מוצפנים.
+
+**[הורדות ומדריכים בעברית](https://binyx-shield.bennybra.chatgpt.site/he) · [Downloads and guides in English](https://binyx-shield.bennybra.chatgpt.site/en)**
+
+[ניסיון עסקי חינם לשנה לעד 10 תחנות](https://binyx-shield.bennybra.chatgpt.site/he#trial) · [One-year business trial for up to 10 PCs](https://binyx-shield.bennybra.chatgpt.site/en#trial)
+
 ## ערוצי הפצה פעילים / Active pilot channels
 
 גרסאות הפיילוט הנוכחיות / Current pilot versions. חתימות SHA-256/RSA מאומתות על ידי התוכנות עם מפתח ההפצה הקבוע.
