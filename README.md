@@ -6,6 +6,12 @@ SIMBA helps Windows users spot performance bottlenecks and review security alert
 
 [Business trial details in Hebrew](https://binyx-shield.bennybra.chatgpt.site/he#trial) · [One-year business trial for up to 10 PCs](https://binyx-shield.bennybra.chatgpt.site/en#trial)
 
+**[Operator sign-in](https://binyx-shield.bennybra.chatgpt.site/operator#english)** · [Personal PC setup](https://binyx-shield.bennybra.chatgpt.site/en#downloads) · [Data and privacy](https://binyx-shield.bennybra.chatgpt.site/en#privacy) · [Support](https://binyx-shield.bennybra.chatgpt.site/en#guides)
+
+## Beta 1.14.2 · 27 December 2026
+
+The new SIMBA lion icon, performance dial and expanded risk review are available to Windows testers. The operator desk now groups settings under Tools. The private license manager also has a new layout. This beta still needs field testing. Choose Beta in each installed app to try it. [Channel instructions](https://binyx-shield.bennybra.chatgpt.site/beta#english).
+
 ## Stable releases
 
 The apps verify each update manifest’s RSA/SHA-256 signature using the built-in release public key.
