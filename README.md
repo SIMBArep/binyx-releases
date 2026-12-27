@@ -8,9 +8,9 @@ SIMBA helps Windows users spot performance bottlenecks and review security alert
 
 **[Operator sign-in](https://binyx-shield.bennybra.chatgpt.site/operator#english)** · [Personal PC setup](https://binyx-shield.bennybra.chatgpt.site/en#downloads) · [Data and privacy](https://binyx-shield.bennybra.chatgpt.site/en#privacy) · [Support](https://binyx-shield.bennybra.chatgpt.site/en#guides)
 
-## Beta 1.14.2 · 27 December 2026
+## Beta 1.14.3 · 27 December 2026
 
-The new SIMBA lion icon, performance dial and expanded risk review are available to Windows testers. The operator desk now groups settings under Tools. The private license manager also has a new layout. This beta still needs field testing. Choose Beta in each installed app to try it. [Channel instructions](https://binyx-shield.bennybra.chatgpt.site/beta#english).
+Setup explains which provider ID to enter and what the technician receives. The 25 troubleshooting guides now give shorter steps in Hebrew and English. Operator and License Manager use distinct labels for customer connections, workstation activation and sign-in. Field testing is still in progress. Choose Beta in each installed app to try it. [Channel instructions](https://binyx-shield.bennybra.chatgpt.site/beta#english).
 
 ## Stable releases
 
@@ -42,6 +42,6 @@ Windows testing is still in progress. The installers do not yet have Authenticod
 
 ### Previous pilot files
 
-Historical files remain unchanged in [downloads](downloads/) and [updates](updates/). The old [PowerShell retriever](downloads/Get-SIMBA-Pilot-Installers.ps1) is only for historical installers; do not use it as the current distribution.
+Historical files remain unchanged in [downloads](downloads/) and [updates](updates/). The [PowerShell retriever](downloads/Get-SIMBA-Pilot-Installers.ps1) is for archived pilot builds only. Use the stable downloads above for a new installation.
 
 All customer-specific enrollment files, credentials, private keys and customer information must remain private.
