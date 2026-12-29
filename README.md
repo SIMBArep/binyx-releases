@@ -8,11 +8,13 @@ SIMBA helps you find what is slowing down your Windows PC and explains what to d
 
 **[Operator sign-in](https://binyx-shield.bennybra.chatgpt.site/operator#english)** · [Personal PC setup](https://binyx-shield.bennybra.chatgpt.site/en#downloads) · [Data and privacy](https://binyx-shield.bennybra.chatgpt.site/en#privacy) · [Support](https://binyx-shield.bennybra.chatgpt.site/en#guides)
 
-## Windows client beta 1.15.0-beta.1 · 28 December 2026
+## Windows client and Operator beta 1.15.1-beta.1 · 30 December 2026
 
-[Full beta installer](downloads/Binyx-Setup-1.15.0.exe) · [How to join](https://binyx-shield.bennybra.chatgpt.site/beta#english)
+[Full beta installer](downloads/Binyx-Setup-1.15.1.exe) · [Operator beta](downloads/Binyx-Operator-Setup-1.15.1.exe) · [How to join](https://binyx-shield.bennybra.chatgpt.site/beta#english)
 
-Run this installer once with administrator approval, including when upgrading from an older beta. Under Menu → Software updates → Channel, select Beta for future previews. Checks can run hourly. Choose Download to save a verified temporary installer, then Install to request administrator approval. These changes apply to the new client only.
+Run this installer once with administrator approval, including when upgrading from an older beta. Under Menu → Software updates → Channel, select Beta for future previews. Check for updates manually. Choose Download to save a verified temporary installer, then Install to request administrator approval. This two-step flow applies to the client. Windows installation and pairing tests are pending.
+
+The new client explains startup items, opens Windows startup settings and shows disk information when available. New provider ID connections share the CPU model, RAM capacity and time above 90% per resource over the past seven days after approval. Existing provider ID customers can enable this in connection settings. In Operator, right-click to review alerts or mute a PC or a specific alert on this desk.
 
 The compact dashboard brings the main controls into view. Only sustained CPU, memory or disk activity above 90% for three consecutive minutes, or less than 15 GB free on C:, triggers a new desktop alert. Click for an explanation, suggested actions and a way to contact a technician.
 
